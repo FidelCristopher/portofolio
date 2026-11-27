@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='utf-8'>
+<style>
+  @page {
+    size: A4 portrait;
+    margin: 10mm 13mm;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: #111827;
+    font-size: 9pt;
+    line-height: 1.35;
+    margin: 0;
+    padding: 0;
+  }
+  .page {
+    page-break-after: always;
+    height: 277mm; /* Standard printable A4 height */
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  .page:last-child {
+    page-break-after: avoid;
+  }
+  h1 {
+    font-size: 19pt;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin: 0 0 2px 0;
+    color: #0f172a;
+    text-transform: uppercase;
+  }
+  .subtitle {
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: #1e293b;
+    margin-bottom: 4px;
+  }
+  .contact-bar {
+    font-size: 8.5pt;
+    color: #475569;
+    margin-bottom: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .contact-bar a {
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .section-title {
+    font-size: 9.5pt;
+    font-weight: 800;
+    color: #0f172a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1.2px solid #cbd5e1;
+    padding-bottom: 2px;
+    margin-top: 9px;
+    margin-bottom: 5px;
+  }
+  .entry {
+    margin-bottom: 6px;
+  }
+  .entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-weight: 700;
+    font-size: 9pt;
+    color: #0f172a;
+  }
+  .entry-sub {
+    display: flex;
+    justify-content: space-between;
+    font-size: 8.5pt;
+    color: #334155;
+    font-style: italic;
+    margin-bottom: 2px;
+  }
+  .entry-tech {
+    font-weight: 600;
+    color: #475569;
+    font-style: normal;
+  }
+  ul {
+    margin: 2px 0 0 0;
+    padding-left: 14px;
+  }
+  li {
+    margin-bottom: 1.5px;
+    font-size: 8.4pt;
+    color: #1e293b;
+    line-height: 1.32;
+  }
+  .skills-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5px;
+    font-size: 8.4pt;
+  }
+  .skills-row strong {
+    color: #0f172a;
+  }
+</style>
+</head>
+<body>
+  <div class='page'>
+    <h1>FIDEL CRISTOPHER</h1>
+    <div class='subtitle'>AI &amp; Machine Learning Engineer &bull; Systems &amp; Software Developer</div>
+    <div class='contact-bar'>
+      <span>Indonesia</span> &bull;
+      <a href='mailto:fidelcristropher@gmail.com'>fidelcristropher@gmail.com</a> &bull;
+      <span>+62 878-8859-4168</span> &bull;
+      <a href='https://linkedin.com/in/fidel-cristopher-292062302'>linkedin.com/in/fidel-cristopher-292062302</a> &bull;
+      <a href='https://github.com/fidelcristopher'>github.com/fidelcristopher</a>
+    </div>
+
+    <div class='section-title'>Professional Summary</div>
+    <p style='margin: 0; font-size: 8.5pt; line-height: 1.36; color: #1e293b; text-align: justify;'>
+      Computer Science undergraduate at BINUS University specializing in Artificial Intelligence, Deep Learning, Computer Vision, and High-Performance Systems Architecture. Proven track record engineering production-grade desktop environments (Tauri v2 / Rust), real-time edge AI models (YOLOv8-seg, 1D-CNN), speech recognition pipelines, and multi-agent AI protocols (Model Context Protocol). Multi-time 1st and 2nd place winner in national technology and innovation competitions, actively sharpening algorithmic problem-solving on Codeforces.
+    </p>
+
+    <div class='section-title'>Education</div>
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>Bina Nusantara University (BINUS University)</span>
+        <span>2024 &ndash; Present (Exp. 2028)</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Bachelor of Computer Science (Teknik Informatika)</span>
+        <span>Malang / Jakarta, Indonesia</span>
+      </div>
+      <ul>
+        <li><strong>Relevant Coursework:</strong> Deep Learning, Computer Vision, Speech Recognition, Natural Language Processing, Computational Biology, Data Structures &amp; Algorithms, Object-Oriented Programming, Relational Databases.</li>
+        <li><strong>Academic Excellence:</strong> Completed 35+ verified research modules spanning deep neural networks, diffusion models, acoustic DSP, and bioinformatics pipelines.</li>
+      </ul>
+    </div>
+    <div class='entry' style='margin-bottom: 4px;'>
+      <div class='entry-header'>
+        <span>SMA Kristen Nasional Anglo</span>
+        <span>2022 &ndash; 2024</span>
+      </div>
+      <div class='entry-sub'>
+        <span>High School Diploma &ndash; Natural Sciences (MIPA)</span>
+        <span>Indonesia</span>
+      </div>
+    </div>
+
+    <div class='section-title'>Technical Skills</div>
+    <div class='skills-grid'>
+      <div class='skills-row'><strong>Machine Learning &amp; Deep Learning:</strong> PyTorch, TensorFlow, Keras, Scikit-Learn, 1D/2D CNN, YOLOv8-seg, Diffusion Models (DDPM), GAN/DCGAN, VAE, Autoencoders, Seq2Seq, Transfer Learning, Model Optimization</div>
+      <div class='skills-row'><strong>Computer Vision &amp; Audio DSP:</strong> OpenCV, MediaPipe Pose Estimation, SIFT, ORB, KAZE, Haar Cascades, Librosa, STFT, FFT Spectrograms, Acoustic Filters, Speech DSP</div>
+      <div class='skills-row'><strong>Programming Languages:</strong> Python, Rust, C++ (C++23), Kotlin 2.2, TypeScript, JavaScript, SQL (PostgreSQL, MySQL), PHP</div>
+      <div class='skills-row'><strong>Frameworks &amp; Systems:</strong> Tauri v2 (Rust Desktop), FastAPI, Next.js 16, React 19, Android (Jetpack Compose), Remotion (Code-to-Video), @xyflow/react, Socket IPC / MCP, WebSockets, Tailwind CSS v4, Laravel</div>
+      <div class='skills-row'><strong>Tools &amp; DevOps:</strong> Docker, Git / GitHub, Linux / WSL, Jupyter Notebook, xterm.js, Blender API (bpy), VS Code, Android Studio, Figma</div>
+    </div>
+
+    <div class='section-title'>Featured Projects</div>
+    <!-- Project 1: Axon Studio -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>Axon Studio &ndash; Neural Synapse Workspace for Multi-Agent Orchestration</span>
+        <span>2026</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Lead Systems Architect &amp; Core Developer</span>
+        <span class='entry-tech'>Tauri v2, Rust, React 19, TypeScript, @xyflow/react, xterm.js, Zustand</span>
+      </div>
+      <ul>
+        <li>Engineered an event-driven desktop studio replacing conventional tiling terminals with a dynamic biological neural synapse canvas, coordinating specialized autonomous coding agents.</li>
+        <li>Implemented a strict Zero-Idle Token Guarantee architecture ensuring agents consume zero LLM tokens in standby, invoking API pipelines strictly on explicit prompts or directed peer-to-peer delegation events.</li>
+        <li>Designed radial synaptic graph topology with central Brain Hub and floating peek terminals powered by xterm.js for auditability without screen clutter.</li>
+      </ul>
+    </div>
+
+    <!-- Project 2: AMORA -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>AMORA &ndash; AI-Powered Pregnancy Fitness &amp; Movement Safety Platform</span>
+        <span>2025 &ndash; 2026</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Lead AI &amp; Computer Vision Developer</span>
+        <span class='entry-tech'>Python, MediaPipe, 1D-CNN, LLMs, Healthcare Tech</span>
+      </div>
+      <ul>
+        <li>Architected a real-time computer vision and pose tracking pipeline using MediaPipe to capture maternal movement kinematics via smartphone feeds, evaluating safety against ACOG and Mayo Clinic clinical guidelines.</li>
+        <li>Engineered a 1D-Convolutional Neural Network (1D-CNN) trained on sequential kinematic joint-angle vectors to classify safe vs. hazardous maternal movement trajectories.</li>
+        <li>Integrated Large Language Models (LLM) to deliver instant, personalized coaching corrections based on detected joint-angle deviations and trimester fitness constraints.</li>
+        <li>Awarded <strong>2nd Place Winner</strong> at the National Beyond Business Plan Competition (Universitas Ciputra Surabaya, May 2025).</li>
+      </ul>
+    </div>
+
+    <!-- Project 3: AutoCast -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>AutoCast &ndash; Autonomous Narrative Video Pipeline &amp; Studio Desktop</span>
+        <span>2026</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Lead Full-Stack &amp; Automation Developer</span>
+        <span class='entry-tech'>Python, Remotion, React 19, Gemini 3.8 Flash, Playwright, YouTube Data API v3</span>
+      </div>
+      <ul>
+        <li>Developed an automated desktop studio integrating multi-provider script generation (Pi Agent Gemini 3.8 Flash, Ollama, Google AI Studio) with programmatic code-to-video rendering via Remotion and React 19.</li>
+        <li>Engineered headless browser workflows via Playwright for workspace synthesis and an automated YouTube Data API v3 publisher handling chunked media uploads and release scheduling.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class='page'>
+    <div class='section-title' style='margin-top: 0;'>Featured Projects (Continued)</div>
+
+    <!-- Project 4: HaloHanzi -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>HaloHanzi &ndash; Story-Driven Mandarin Chinese Learning Application</span>
+        <span>2026</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Native Mobile Developer &amp; UI Designer</span>
+        <span class='entry-tech'>Kotlin 2.2, Android Jetpack Compose, Material3, Native TTS, Gradle</span>
+      </div>
+      <ul>
+        <li>Built an intuitive Android application centered on comprehensible input, featuring controlled-vocabulary graded reader stories (HSK 1 through HSK 2+), instant tap-to-translate dictionary modals, and Ruby Pinyin toggles.</li>
+        <li>Integrated native offline Android Text-to-Speech (TTS) engine delivering synchronized sentence-by-sentence karaoke text narration and interactive sentence builder drag drills without cloud dependencies.</li>
+      </ul>
+    </div>
+
+    <!-- Project 5: RailSense -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>RailSense &ndash; Intelligent Railway Crossing &amp; Traffic Light Interlocking System</span>
+        <span>2026</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Computer Vision &amp; Backend Engineer</span>
+        <span class='entry-tech'>Python, YOLOv8-seg, PyTorch (CUDA), OpenCV, FastAPI, Next.js</span>
+      </div>
+      <ul>
+        <li>Engineered an intelligent railway crossing surveillance and traffic light interlocking system to prevent vehicles and pedestrians from getting trapped on tracks during approaching train signals.</li>
+        <li>Trained and optimized a YOLOv8-seg (instance segmentation) model with CUDA acceleration, precisely isolating track zones, crossing barriers, vehicles, and pedestrians with pixel-level polygon masks under adverse weather.</li>
+        <li>Constructed a sub-50ms FastAPI inference backend streaming telemetry to a Next.js operations dashboard, triggering automated traffic light signals (Yellow/Red) and emergency sirens.</li>
+      </ul>
+    </div>
+
+    <!-- Project 6: VoiceDeck -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>VoiceDeck &ndash; Hands-Free Real-Time Speech Pitching Assistant</span>
+        <span>2026</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Core Developer &amp; Audio DSP Engineer</span>
+        <span class='entry-tech'>Python, Real-Time Audio DSP, Librosa, Speech Recognition, PyQt6</span>
+      </div>
+      <ul>
+        <li>Engineered an ultra-low latency (&lt;100ms) on-device speech recognition presentation assistant enabling hands-free slide navigation, pointer controls, and metric highlights via natural voice triggers.</li>
+        <li>Implemented a local acoustic digital signal processing (DSP) pipeline utilizing Short-Time Fourier Transform (STFT) and acoustic feature filters for 100% offline, privacy-first execution.</li>
+        <li>Built a cross-platform desktop overlay interface using PyQt6, executing seamlessly in the background across PowerPoint, Keynote, and Google Slides.</li>
+      </ul>
+    </div>
+
+    <!-- Project 7: Blender Desktop Bridge MCP -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>Blender Desktop Bridge &ndash; Model Context Protocol (MCP) Server</span>
+        <span>2026</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Systems Architect &amp; Agent Protocol Developer</span>
+        <span class='entry-tech'>Python (bpy), Model Context Protocol (MCP), Socket / IPC, Automation</span>
+      </div>
+      <ul>
+        <li>Architected an official Model Context Protocol (MCP) server establishing real-time bidirectional communication between AI coding agents (Claude Desktop, Cursor, Pi Agent) and active Blender 3D desktop sessions.</li>
+        <li>Implemented a robust local IPC socket streaming protocol enabling natural language autonomous Python (bpy) execution, 3D asset generation, and viewport feedback loops.</li>
+      </ul>
+    </div>
+
+    <!-- Project 8: MatchaTcih -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>MatchaTcih &ndash; Artisan Sparkling Matcha 3D Web &amp; Crafting Atelier</span>
+        <span>2026</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Frontend &amp; 3D Web Developer</span>
+        <span class='entry-tech'>WebGL, Three.js, Google &lt;model-viewer&gt;, JavaScript, CSS Tokens</span>
+      </div>
+      <ul>
+        <li>Built a high-performance WebGL 3D interactive showcase featuring real-time 3D can simulation, layer pinch exploration, sensory recipe crafting sandbox, and bilingual (EN/ID) kiosk interface.</li>
+        <li>Optimized 3D asset geometry, materials, and physics-based cursor interactions, maintaining a locked 60 FPS across mobile and desktop displays.</li>
+      </ul>
+    </div>
+
+    <!-- Project 9: EMPOREX -->
+    <div class='entry'>
+      <div class='entry-header'>
+        <span>EMPOREX &ndash; Digital Agricultural Export &amp; B2B Traceability Ecosystem</span>
+        <span>2025</span>
+      </div>
+      <div class='entry-sub'>
+        <span>Systems Designer &amp; Co-Creator</span>
+        <span class='entry-tech'>Platform Architecture, Supply Chain Systems, E-Commerce</span>
+      </div>
+      <ul>
+        <li>Designed the digital architecture for an international B2B agricultural export platform connecting Indonesian traditional herbal and spice (empon-empon) smallholder farmers directly to global commercial buyers.</li>
+        <li>Structured digital supply chain verification, fair-price transparency mechanisms, and export compliance workflows, removing predatory intermediaries.</li>
+        <li>Won <strong>1st Place Winner</strong> at National Business Plan Competition 6 and <strong>2nd Place</strong> at BINUS Festival Business Plan Competition.</li>
+      </ul>
+    </div>
+
+    <div class='section-title'>Honors &amp; Awards</div>
+    <ul style='margin-bottom: 6px;'>
+      <li><strong>1st Place Winner</strong> &ndash; National Business Plan Competition 6 (Service Category), Universitas Akprind Indonesia &amp; ENTRE.IDN (June 2025)</li>
+      <li><strong>2nd Place Winner</strong> &ndash; National Competition, Beyond Business Plan Event, Universitas Ciputra Surabaya (May 2025)</li>
+      <li><strong>2nd Place Winner</strong> &ndash; Business Plan Competition, Binus Festival, BINUS University (May 2025)</li>
+    </ul>
+
+    <div class='section-title'>Certifications &amp; Open Source</div>
+    <ul style='margin-bottom: 0;'>
+      <li><strong>Fundamentals of Deep Learning</strong> &ndash; NVIDIA Deep Learning Institute (Credential ID: CIP8dRkVR_6EmZfAqAQVtA | October 2024)</li>
+      <li><strong>Competitive Programming (@FidelCristopher on Codeforces):</strong> Actively practicing algorithmic problem solving spanning Greedy, Graph Theory, Strings, Dynamic Programming, and Math.</li>
+      <li><strong>Open Source &amp; Research Coursework Hub:</strong> Maintained 12+ public repositories with 250+ contributions over the past year, documenting 35+ reproducible modules in Deep Learning, Computer Vision, Speech DSP, and Mobile Engineering.</li>
+    </ul>
+  </div>
+</body>
+</html>
