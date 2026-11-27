@@ -110,6 +110,14 @@ export function StackSection() {
               </a>
             </li>
             <li className="flex">
+              <a href="https://www.rust-lang.org/" target="_blank" rel="noopener noreferrer" className="flex h-(--badge-height) items-center justify-center gap-1.5 rounded-lg bg-muted/60 px-1.75 font-mono text-xs text-foreground inset-ring-1 inset-ring-border transition-colors hover:bg-muted/90 [&_svg]:pointer-events-none [&_svg]:size-3.5 [&_svg]:shrink-0 [&_svg]:text-muted-foreground/80">
+                <svg viewBox="0 0 24 24" fill="currentColor" className="size-3.5 text-orange-400">
+                  <path d="M23.834 11.233c-.02-.206-.05-.411-.088-.614l-2.476-.791a8.558 8.558 0 0 0-.847-1.464l1.32-2.253a11.968 11.968 0 0 0-1.428-1.428l-2.253 1.32a8.558 8.558 0 0 0-1.464-.847l-.791-2.476a11.968 11.968 0 0 0-2.019-.088l-.791 2.476a8.558 8.558 0 0 0-1.464.847L7.284 4.674A11.968 11.968 0 0 0 5.856 6.102l1.32 2.253a8.558 8.558 0 0 0-.847 1.464L3.853 10.62a11.968 11.968 0 0 0-.088 2.019l2.476.791c.22.518.506 1.012.847 1.464l-1.32 2.253a11.968 11.968 0 0 0 1.428 1.428l2.253-1.32c.518.22 1.012.506 1.464.847l.791 2.476c.67.058 1.349.058 2.019 0l.791-2.476c.518-.22 1.012-.506 1.464-.847l2.253 1.32a11.968 11.968 0 0 0 1.428-1.428l-1.32-2.253c.34-.452.627-.946.847-1.464l2.476-.791c.058-.67.058-1.349 0-2.019zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/>
+                </svg>
+                Rust
+              </a>
+            </li>
+            <li className="flex">
               <a href="https://kotlinlang.org/" target="_blank" rel="noopener noreferrer" className="flex h-(--badge-height) items-center justify-center gap-1.5 rounded-lg bg-muted/60 px-1.75 font-mono text-xs text-foreground inset-ring-1 inset-ring-border transition-colors hover:bg-muted/90 [&_svg]:pointer-events-none [&_svg]:size-3.5 [&_svg]:shrink-0 [&_svg]:text-muted-foreground/80">
                 <svg viewBox="0 0 24 24" fill="currentColor" className="size-3.5 text-purple-400">
                   <path d="M24 24H0V0h24L12 12Z"/>
@@ -152,6 +160,17 @@ export function StackSection() {
                   <path d="M12 18h.01"/>
                 </svg>
                 Android / Jetpack Compose
+              </a>
+            </li>
+            <li className="flex">
+              <a href="https://v2.tauri.app/" target="_blank" rel="noopener noreferrer" className="flex h-(--badge-height) items-center justify-center gap-1.5 rounded-lg bg-muted/60 px-1.75 font-mono text-xs text-foreground inset-ring-1 inset-ring-border transition-colors hover:bg-muted/90 [&_svg]:pointer-events-none [&_svg]:size-3.5 [&_svg]:shrink-0 [&_svg]:text-muted-foreground/80">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-app-window text-cyan-400">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="M10 4v4"/>
+                  <path d="M2 8h20"/>
+                  <path d="M6 4v4"/>
+                </svg>
+                Tauri v2
               </a>
             </li>
             <li className="flex">

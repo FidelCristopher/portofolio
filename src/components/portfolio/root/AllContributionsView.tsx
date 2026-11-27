@@ -4,6 +4,42 @@ import { GithubSection } from "./GithubSection";
 export function AllContributionsView() {
   const userRepos = [
     {
+      title: "axon",
+      repo: "FidelCristopher/axon",
+      url: "https://github.com/FidelCristopher/axon",
+      description: "Neural Synapse Workspace for Multi-Agent Coding Orchestration. Built with Tauri v2, Rust, React 19, @xyflow/react, and xterm.js.",
+      stars: 0,
+      language: "TypeScript / Rust",
+      tags: ["Tauri v2", "Rust", "React 19", "TypeScript", "@xyflow/react", "Multi-Agent"]
+    },
+    {
+      title: "RailSense",
+      repo: "FidelCristopher/RailSense",
+      url: "https://github.com/FidelCristopher/RailSense",
+      description: "Intelligent railway crossing and safety traffic light interlocking system powered by YOLOv8-seg instance segmentation and FastAPI.",
+      stars: 0,
+      language: "Python",
+      tags: ["Python", "YOLOv8-seg", "Computer Vision", "PyTorch", "FastAPI", "Next.js"]
+    },
+    {
+      title: "matcha-simulation",
+      repo: "FidelCristopher/matcha-simulation",
+      url: "https://github.com/FidelCristopher/matcha-simulation",
+      description: "Interactive real-time 3D ceremonial matcha showcase and sensory crafting atelier built with Three.js and Google model-viewer.",
+      stars: 0,
+      language: "JavaScript / CSS",
+      tags: ["WebGL", "Three.js", "model-viewer", "3D Simulation", "JavaScript"]
+    },
+    {
+      title: "generative-models-study",
+      repo: "FidelCristopher/generative-models-study",
+      url: "https://github.com/FidelCristopher/generative-models-study",
+      description: "Empirical comparative study of generative models (Autoencoder, VAE, GAN, DCGAN, DDPM Diffusion) and MLP classifier bounds on Fashion-MNIST.",
+      stars: 0,
+      language: "Jupyter Notebook",
+      tags: ["PyTorch", "Diffusion (DDPM)", "GAN", "VAE", "Deep Learning", "Fashion-MNIST"]
+    },
+    {
       title: "AMORA",
       repo: "FidelCristopher/AMORA",
       url: "https://github.com/FidelCristopher/AMORA",
