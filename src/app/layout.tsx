@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://fidelcristopher.vercel.app"),
+  metadataBase: new URL("https://www.fidelcristopher.site"),
   title: "Fidel Cristopher | AI & Machine Learning Engineer",
   description: "Undergraduate student at Binus University passionate about AI, Machine Learning, and Deep Learning. Bridging the gap between algorithm design and intuitive UI/UX using Figma and modern web development.",
   keywords: [
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Fidel Cristopher | AI & Machine Learning Engineer",
     description: "Undergraduate student at Binus University passionate about AI, Machine Learning, and Deep Learning. Bridging the gap between algorithm design and intuitive UI/UX using Figma and modern web development.",
-    url: "https://fidelcristopher.vercel.app",
+    url: "https://www.fidelcristopher.site",
     siteName: "Fidel Cristopher",
     locale: "en_US",
     type: "website",
